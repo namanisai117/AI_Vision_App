@@ -1,0 +1,30 @@
+# Virtual environment
+ai_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Models & large files
+*.h5
+*.pt
+
+# Logs & data
+*.xlsx
+*.avi
+*.wav
+
+# Temp files
+temp_*
+*.jpg
+
+# Databases
+my_database/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
